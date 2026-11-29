@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "baseURL": "https://TU-DOMINIO.r2.dev/musica",
+  "tracks": [
+    {"id": "t001", "title": "Amanecer en Valpo", "artist": "Luna Roja", "album": "Costa Azul", "file": "luna-roja_amanecer-en-valpo.mp3", "duration": 201, "cover": null, "genre": "Pop", "mood": "Relax"},
+    {"id": "t002", "title": "Luces de Ciudad", "artist": "Luna Roja", "album": "Costa Azul", "file": "luna-roja_luces-de-ciudad.mp3", "duration": 187, "cover": null, "genre": "Pop", "mood": "Fiesta"},
+    {"id": "t003", "title": "Nada que Perder", "artist": "Tormenta Sur", "album": "Camino Largo", "file": "tormenta-sur_nada-que-perder.mp3", "duration": 232, "cover": null, "genre": "Rock", "mood": "Gimnasio"},
+    {"id": "t004", "title": "Ruta 68", "artist": "Tormenta Sur", "album": "Camino Largo", "file": "tormenta-sur_ruta-68.mp3", "duration": 215, "cover": null, "genre": "Rock", "mood": "Gimnasio"},
+    {"id": "t005", "title": "Neón", "artist": "Pulso Digital", "album": "Circuitos", "file": "pulso-digital_neon.mp3", "duration": 244, "cover": null, "genre": "Electrónica", "mood": "Fiesta"},
+    {"id": "t006", "title": "Madrugada", "artist": "Pulso Digital", "album": "Circuitos", "file": "pulso-digital_madrugada.mp3", "duration": 258, "cover": null, "genre": "Electrónica", "mood": "Estudiar"},
+    {"id": "t007", "title": "Lluvia de Verano", "artist": "Marea Baja", "album": "Siesta", "file": "marea-baja_lluvia-de-verano.mp3", "duration": 176, "cover": null, "genre": "Chill", "mood": "Relax"},
+    {"id": "t008", "title": "Té de Medianoche", "artist": "Marea Baja", "album": "Siesta", "file": "marea-baja_te-de-medianoche.mp3", "duration": 193, "cover": null, "genre": "Chill", "mood": "Estudiar"},
+    {"id": "t009", "title": "Calle Principal", "artist": "Don Verso", "album": "Barrio Alto", "file": "don-verso_calle-principal.mp3", "duration": 209, "cover": null, "genre": "Hip-Hop", "mood": "Gimnasio"},
+    {"id": "t010", "title": "Sin Filtro", "artist": "Don Verso", "album": "Barrio Alto", "file": "don-verso_sin-filtro.mp3", "duration": 198, "cover": null, "genre": "Hip-Hop", "mood": "Fiesta"},
+    {"id": "t011", "title": "Perreo en la Playa", "artist": "Ritmo Latino", "album": "Verano Eterno", "file": "ritmo-latino_perreo-en-la-playa.mp3", "duration": 183, "cover": null, "genre": "Reggaeton", "mood": "Fiesta"},
+    {"id": "t012", "title": "Bailando Lento", "artist": "Ritmo Latino", "album": "Verano Eterno", "file": "ritmo-latino_bailando-lento.mp3", "duration": 205, "cover": null, "genre": "Reggaeton", "mood": "Fiesta"},
+    {"id": "t013", "title": "Páginas en Blanco", "artist": "Marea Baja", "album": "Siesta", "file": "marea-baja_paginas-en-blanco.mp3", "duration": 222, "cover": null, "genre": "Chill", "mood": "Estudiar"},
+    {"id": "t014", "title": "Horizonte", "artist": "Luna Roja", "album": "Costa Azul", "file": "luna-roja_horizonte.mp3", "duration": 190, "cover": null, "genre": "Pop", "mood": "Relax"},
+    {"id": "t015", "title": "Última Estación", "artist": "Tormenta Sur", "album": "Camino Largo", "file": "tormenta-sur_ultima-estacion.mp3", "duration": 267, "cover": null, "genre": "Rock", "mood": "Relax"},
+    {"id": "t016", "title": "Código Fuente", "artist": "Pulso Digital", "album": "Circuitos", "file": "pulso-digital_codigo-fuente.mp3", "duration": 236, "cover": null, "genre": "Electrónica", "mood": "Estudiar"}
+  ]
+}

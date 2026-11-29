@@ -1,0 +1,10 @@
+*.xcodeproj
+Support/Info.plist
+build/
+Payload/
+*.ipa
+.DS_Store
+tools/config.json
+tools/catalog.json
+tools/_cover_tmp.*
+__pycache__/

@@ -1,0 +1,32 @@
+name: MusicaDJ
+options:
+  bundleIdPrefix: com.usuario
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  MusicaDJ:
+    type: application
+    platform: iOS
+    sources:
+      - path: MusicaDJ
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.usuario.musicadj
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: Support/Info.plist
+      properties:
+        CFBundleDisplayName: MúsicaDJ
+        UILaunchScreen: {}
+        UIBackgroundModes:
+          - audio
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        ITSAppUsesNonExemptEncryption: false

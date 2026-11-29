@@ -1,0 +1,9 @@
+{
+  "music_folder": "C:\\Users\\TU_USUARIO\\Music\\MusicaDJ",
+  "endpoint_url": "https://TU_ACCOUNT_ID.r2.cloudflarestorage.com",
+  "access_key_id": "PEGA_AQUI_EL_ACCESS_KEY_ID",
+  "secret_access_key": "PEGA_AQUI_EL_SECRET_ACCESS_KEY",
+  "bucket": "musica",
+  "prefix": "musica",
+  "public_base_url": "https://pub-XXXXXXXX.r2.dev"
+}
