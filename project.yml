@@ -1,0 +1,48 @@
+name: Tunify
+options:
+  bundleIdPrefix: com.usuario
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+packages:
+  GoogleSignIn:
+    url: https://github.com/google/GoogleSignIn-iOS
+    from: 7.1.0
+targets:
+  Tunify:
+    type: application
+    platform: iOS
+    sources:
+      - path: Tunify
+    dependencies:
+      - package: GoogleSignIn
+        product: GoogleSignIn
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.usuario.tunify
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: Support/Info.plist
+      properties:
+        CFBundleDisplayName: Tunify
+        UILaunchScreen: {}
+        UIBackgroundModes:
+          - audio
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        ITSAppUsesNonExemptEncryption: false
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        # --- Google Sign-In: REEMPLAZA los dos valores con los de tu cliente OAuth de iOS (ver GUIA_CAMBIOS.md) ---
+        GIDClientID: REEMPLAZA_CLIENT_ID.apps.googleusercontent.com
+        CFBundleURLTypes:
+          - CFBundleURLName: com.usuario.tunify.google
+            CFBundleURLSchemes:
+              - com.googleusercontent.apps.REEMPLAZA_CLIENT_ID
+        NSLocalNetworkUsageDescription: Tunify se conecta a tu servidor de música en la red local.
