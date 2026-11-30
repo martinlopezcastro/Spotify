@@ -40,9 +40,9 @@ targets:
         NSAppTransportSecurity:
           NSAllowsArbitraryLoads: true
         # --- Google Sign-In: REEMPLAZA los dos valores con los de tu cliente OAuth de iOS (ver GUIA_CAMBIOS.md) ---
-        GIDClientID: REEMPLAZA_CLIENT_ID.apps.googleusercontent.com
+        GIDClientID: 734589300882-66ilrhl3bkljos72l1vj45cb0dg6pfi5.apps.googleusercontent.com
         CFBundleURLTypes:
           - CFBundleURLName: com.usuario.tunify.google
             CFBundleURLSchemes:
-              - com.googleusercontent.apps.REEMPLAZA_CLIENT_ID
+              - com.googleusercontent.apps.734589300882-66ilrhl3bkljos72l1vj45cb0dg6pfi5
         NSLocalNetworkUsageDescription: Tunify se conecta a tu servidor de música en la red local.
